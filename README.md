@@ -4,24 +4,21 @@ A native macOS CRM for a freelancer who builds websites for local businesses –
 
 ![Swift](https://img.shields.io/badge/Swift-5-orange) ![Platform](https://img.shields.io/badge/macOS-14%2B-blue) ![SwiftUI](https://img.shields.io/badge/UI-SwiftUI-informational) ![License](https://img.shields.io/badge/license-MIT-green)
 
+![CashDesk on a Mac](docs/screenshots/01-cashdesk-na-macu.png)
+
 > The user interface is in Polish – the app was built for a real workflow on the Polish market. Code, comments and documentation are in English.
 
 ## Screenshots
 
-Screenshots go in [`docs/screenshots/`](docs/screenshots/). Suggested set:
+Promotional renders of the interface with fictional demo data (the UI is in Polish).
 
-| File | Screen |
-|---|---|
-| `dashboard.png` | Dashboard – KPI tiles, to-do list, revenue chart |
-| `pipeline.png` | Pipeline – kanban board with seven stages |
-| `client.png` | Clients table with the client inspector open |
-| `calling-mode.png` | Calling mode – company card, big phone number, outcome buttons |
-| `maps-import.png` | New client from Maps – preview sheet after ⌘V |
-| `projects.png` | In-progress websites (Realizacje) – work phases and deadlines |
-| `maintenance.png` | Maintenance (Opieka) – monthly fees and renewals |
-| `statistics.png` | Statistics – revenue history, funnel, lead sources |
-
-<!-- ![Dashboard](docs/screenshots/dashboard.png) -->
+<table>
+  <tr><td width="50%" align="center"><img src="docs/screenshots/02-wszystkie-funkcje.png" alt="Feature overview"><br><sub>Feature overview</sub></td><td width="50%" align="center"><img src="docs/screenshots/03-pulpit.png" alt="Dashboard – earnings, to-dos, revenue"><br><sub>Dashboard – earnings, to-dos, revenue</sub></td></tr>
+  <tr><td width="50%" align="center"><img src="docs/screenshots/04-lejek-sprzedazy.png" alt="Sales pipeline – kanban board"><br><sub>Sales pipeline – kanban board</sub></td><td width="50%" align="center"><img src="docs/screenshots/05-tryb-dzwonienia.png" alt="Calling mode – today's queue"><br><sub>Calling mode – today's queue</sub></td></tr>
+  <tr><td width="50%" align="center"><img src="docs/screenshots/06-wynik-rozmowy.png" alt="Call outcome – one click or keys 1–4"><br><sub>Call outcome – one click or keys 1–4</sub></td><td width="50%" align="center"><img src="docs/screenshots/07-dzwonienie-na-macu.png" alt="Calling mode on a MacBook"><br><sub>Calling mode on a MacBook</sub></td></tr>
+  <tr><td width="50%" align="center"><img src="docs/screenshots/08-klient-z-map.png" alt="New client from Maps (⌘V)"><br><sub>New client from Maps (⌘V)</sub></td><td width="50%" align="center"><img src="docs/screenshots/09-realizacje.png" alt="Projects – work phases and deadlines"><br><sub>Projects – work phases and deadlines</sub></td></tr>
+  <tr><td width="50%" align="center"><img src="docs/screenshots/10-opieka-abonamenty.png" alt="Maintenance – monthly plans and renewals"><br><sub>Maintenance – monthly plans and renewals</sub></td><td width="50%" align="center"><img src="docs/screenshots/11-statystyki.png" alt="Statistics – revenue, funnel, sources"><br><sub>Statistics – revenue, funnel, sources</sub></td></tr>
+</table>
 
 ## Features
 
