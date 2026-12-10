@@ -1,0 +1,25 @@
+{
+  "images": [
+    {
+      "filename": "cashdesk-logo-pionowe-kolor-jasne-tlo.svg",
+      "idiom": "universal"
+    },
+    {
+      "appearances": [
+        {
+          "appearance": "luminosity",
+          "value": "dark"
+        }
+      ],
+      "filename": "cashdesk-logo-pionowe-kolor-ciemne-tlo.svg",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  },
+  "properties": {
+    "preserves-vector-representation": true
+  }
+}

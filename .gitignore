@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+build/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.resolved
+
+# Local configuration (signing team etc.) – see Config/Local.example.xcconfig
+Config/Local.xcconfig
+*.local.xcconfig
+
+# Linux check harness output
+Scripts/LinuxCheck/Build/
+
+# Editors
+.vscode/
+.idea/
+*.swp

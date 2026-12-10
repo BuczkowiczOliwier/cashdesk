@@ -1,0 +1,5 @@
+// Shared build settings for every target and configuration.
+// Machine-specific values (signing team) live in Local.xcconfig, which is not committed.
+// Copy Local.example.xcconfig to Local.xcconfig to set them; the build works without it.
+
+#include? "Local.xcconfig"

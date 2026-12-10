@@ -1,0 +1,11 @@
+:root {
+  --cd-ink: #0F1B2D; /* Ink – primary navy */
+  --cd-ink-top: #1D2E4A; /* Ink light – top of the icon gradient */
+  --cd-ink-deep: #0B1422; /* Ink deep – bottom of the icon gradient */
+  --cd-mint: #2ED39A; /* Mint – accent on dark backgrounds */
+  --cd-mint-dark: #14B87E; /* Mint dark – accent on light backgrounds */
+  --cd-slate: #4A5568; /* Slate – secondary text */
+  --cd-line: #E2E6EB; /* Line – borders, separators */
+  --cd-mist: #F4F5F7; /* Mist – light background */
+  --cd-white: #FFFFFF; /* White */
+}

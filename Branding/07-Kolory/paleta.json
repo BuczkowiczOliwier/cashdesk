@@ -1,0 +1,83 @@
+{
+  "ink": {
+    "hex": "#0F1B2D",
+    "rgb": [
+      15,
+      27,
+      45
+    ],
+    "opis": "Ink – primary navy"
+  },
+  "ink_top": {
+    "hex": "#1D2E4A",
+    "rgb": [
+      29,
+      46,
+      74
+    ],
+    "opis": "Ink light – top of the icon gradient"
+  },
+  "ink_deep": {
+    "hex": "#0B1422",
+    "rgb": [
+      11,
+      20,
+      34
+    ],
+    "opis": "Ink deep – bottom of the icon gradient"
+  },
+  "mint": {
+    "hex": "#2ED39A",
+    "rgb": [
+      46,
+      211,
+      154
+    ],
+    "opis": "Mint – accent on dark backgrounds"
+  },
+  "mint_dark": {
+    "hex": "#14B87E",
+    "rgb": [
+      20,
+      184,
+      126
+    ],
+    "opis": "Mint dark – accent on light backgrounds"
+  },
+  "slate": {
+    "hex": "#4A5568",
+    "rgb": [
+      74,
+      85,
+      104
+    ],
+    "opis": "Slate – secondary text"
+  },
+  "line": {
+    "hex": "#E2E6EB",
+    "rgb": [
+      226,
+      230,
+      235
+    ],
+    "opis": "Line – borders, separators"
+  },
+  "mist": {
+    "hex": "#F4F5F7",
+    "rgb": [
+      244,
+      245,
+      247
+    ],
+    "opis": "Mist – light background"
+  },
+  "white": {
+    "hex": "#FFFFFF",
+    "rgb": [
+      255,
+      255,
+      255
+    ],
+    "opis": "White"
+  }
+}

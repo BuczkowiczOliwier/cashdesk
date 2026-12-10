@@ -1,0 +1,4 @@
+// Copy to Config/Local.xcconfig (ignored by git) and fill in your own values.
+
+// Your Apple Developer Team ID (Xcode → Settings → Accounts). Leave empty to sign to run locally.
+DEVELOPMENT_TEAM =
