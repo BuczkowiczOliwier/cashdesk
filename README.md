@@ -99,7 +99,7 @@ Scripts/            asset generator, Linux test harness, promo screenshot genera
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/cashdesk.git
+   git clone https://github.com/BuczkowiczOliwier/cashdesk.git
    cd cashdesk
    ```
 2. *(Optional)* Set your signing team. The project signs to run locally by default; to use your own team, copy the example config and fill in `DEVELOPMENT_TEAM`:
