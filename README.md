@@ -126,7 +126,7 @@ The models and services can also be compiled and tested on Linux (Docker, `swift
 
 ## Author
 
-**[Your Name]** – [Portfolio](https://example.com) · [LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+**Oliwier Buczkowicz** – [LinkedIn](https://www.linkedin.com/in/oliwier-buczkowicz-08052344a/) 
 
 ## License
 
